@@ -1,3 +1,3 @@
 Welcome to the bitmyid wiki!
 
-- Cara Berkontribusi
+- [Cara Berkontribusi](https://github.com/KawanuaDev/bitmyid/wiki/Cara-Berkontribusi)
